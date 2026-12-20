@@ -1,7 +1,7 @@
 namespace game_schedule;
 
 import std;
-import .internal.core;
+import .internal.game_schedule_core;
 
 struct ScheduleResult {
     ok:              bool = false,
@@ -22,7 +22,7 @@ fn sort_systems(deps: const i64[:], n: i64) -> ScheduleResult {
         return ScheduleResult { ok: false, rc: 1, .. };
     }
     var first: i64 = -1;
-    let count = core::kahn_sort(deps, n, first);
+    let count = game_schedule_core::kahn_sort(deps, n, first);
     if count != n {
         return ScheduleResult { ok: false, rc: 2, .. };
     }

@@ -1,4 +1,4 @@
-namespace core;
+namespace game_schedule_core;
 
 import std;
 
