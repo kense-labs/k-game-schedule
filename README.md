@@ -1,6 +1,6 @@
 # k-game-schedule
 
-K1522 · 系统执行顺序 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1522 · 系统执行顺序 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 游戏系统依赖拓扑排序调度器，按有向无环依赖确定性排定执行顺序并拒绝循环依赖。
 
@@ -11,7 +11,7 @@ K1522 · 系统执行顺序 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_schedule;`：
 
 ```sh
-k add kense-labs/k-game-schedule --version "^0.1.0"
+k add kense-labs/k-game-schedule --version "^0.1.1"
 k lock
 k audit
 ```
