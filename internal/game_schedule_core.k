@@ -2,7 +2,7 @@ namespace game_schedule_core;
 
 import std;
 
-fn kahn_sort(deps: const i64[:], n: i64, first_out: i64&) -> i64 {
+inline fn kahn_sort(deps: const i64[:], n: i64, first_out: i64&) -> i64 {
     var done:  i64[8] = [0; 8];
     var count: i64    = 0;
     first_out = -1;
@@ -25,7 +25,7 @@ fn kahn_sort(deps: const i64[:], n: i64, first_out: i64&) -> i64 {
         }
         if pick < 0 { break; }
         if count == 0 { first_out = pick; }
-        done[pick] = 1;
+        done[pick & 7] = 1;
         count += 1;
     }
     return count;

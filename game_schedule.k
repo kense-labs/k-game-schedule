@@ -10,14 +10,14 @@ struct ScheduleResult {
     first_system:    i64  = -1,
 }
 
-fn schedule_diagnostic(rc: i64) -> const u8[:] {
+inline fn schedule_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_system_count"; }
     if rc == 2 { return "cyclic_system_dependency"; }
     return "unknown_error";
 }
 
-fn sort_systems(deps: const i64[:], n: i64) -> ScheduleResult {
+inline fn sort_systems(deps: const i64[:], n: i64) -> ScheduleResult {
     if n <= 0 || n > 8 || deps.len < n {
         return ScheduleResult { ok: false, rc: 1, .. };
     }
